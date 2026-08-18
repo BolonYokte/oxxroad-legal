@@ -1,0 +1,132 @@
+{
+  "nav": {
+    "modes": "Modes",
+    "roadbook": "Roadbook",
+    "features": "Fonctions",
+    "community": "Communauté",
+    "cta": "Télécharger",
+    "map": "Carte"
+  },
+  "hero": {
+    "title1": "L'asphalte s'arrête.",
+    "title2": "Ton monde commence.",
+    "sub": "Navigue hors du bitume et transforme n'importe quel itinéraire en rallye avec un chrono vérifié. Cartes hors ligne, convoi en direct et SOS. Pour moto, VTT et eBike.",
+    "ctaPrimary": "Rejoindre la bêta",
+    "ctaSecondary": "Découvrir l'app",
+    "hint": "Dirige avec la souris. Maintiens pour accélérer"
+  },
+  "manifesto": {
+    "small": "N'importe quelle app suit une trace.",
+    "big1": "Aucune ne vérifie",
+    "big2": "ton temps.",
+    "support": "Planifie, navigue, enregistre et partage. Et quand tu affrontes le chrono, OxxRoad confronte ton parcours au tracé : départ, checkpoints et couloir. Ici, un temps veut dire quelque chose."
+  },
+  "modos": {
+    "title1": "Trois disciplines.",
+    "title2": "Un seul instrument.",
+    "body": "OxxRoad change de peau selon ta machine : itinéraires, profils et tracks pensés pour chaque discipline.",
+    "moto": {
+      "tag": "Moto",
+      "name": "Route moto",
+      "desc": "Pistes rapides, longues liaisons et navigation rallye avec roadbook et caps."
+    },
+    "mtb": {
+      "tag": "VTT",
+      "name": "Trail technique",
+      "desc": "Sentiers, descentes et tracks de la communauté pour chercher la belle ligne."
+    },
+    "ebike": {
+      "tag": "eBike",
+      "name": "Trail assisté",
+      "desc": "Boucles et itinéraires offroad sur mesure, pensés pour ton autonomie et ton niveau."
+    }
+  },
+  "rb": {
+    "title1": "Le roadbook,",
+    "title2": "comme au Dakar.",
+    "body": "N'importe quel track devient un roadbook de rallye : vignettes tulipe, caps et alertes danger, générés automatiquement.",
+    "p1k": "Tripmaster",
+    "p1v": "PARTIEL et ODO en direct, avec réglage fin de l'odomètre comme en course.",
+    "p2k": "Cockpit",
+    "p2v": "Écran de course épuré : la carte s'efface et les vignettes prennent la main.",
+    "p3k": "Repérage",
+    "p3v": "Parcours l'étape depuis ton canapé en mode repérage, avant de rouler."
+  },
+  "ft": {
+    "title": "Équipement de série.",
+    "offline": {
+      "t": "Cartes hors ligne",
+      "d": "Télécharge la zone avant de partir et navigue sans réseau. Ce que tu as déjà vu se garde tout seul."
+    },
+    "rec": {
+      "t": "Enregistrement",
+      "d": "Enregistre ta sortie écran éteint et garde-la comme track."
+    },
+    "sos": {
+      "t": "SOS",
+      "d": "Partage ta position ou appelle à l'aide en deux gestes."
+    },
+    "voz": {
+      "t": "Guidage vocal",
+      "d": "Annonces vocales à chaque manœuvre. Les yeux sur la piste."
+    },
+    "pro": {
+      "t": "OffroadPRO",
+      "d": "Place A et B : l'IA trace des alternatives offroad et compare le terrain."
+    },
+    "loop": {
+      "t": "LoopForge",
+      "d": "Choisis une distance et un départ : OxxRoad fabrique la boucle."
+    },
+    "rally": {
+      "t": "Rallye vérifié",
+      "d": "N'importe quel track devient un rallye : vrai départ, checkpoints automatiques et un classement auquel on peut se fier."
+    },
+    "desc": {
+      "t": "Descentes",
+      "d": "Du point haut au point bas, en privilégiant l'offroad pur."
+    },
+    "alsoLabel": "Et aussi",
+    "also1": "Création de tracks avec profils offroad",
+    "also2": "Import et export GPX",
+    "also3": "Mode une main",
+    "also4": "Calques OXX Dirt",
+    "also5": "6 langues"
+  },
+  "cv": {
+    "title1": "Tu ne roules jamais",
+    "title2": "seul.",
+    "body": "Convoi en direct avec ton groupe, code d'invitation en un geste et les tracks que la communauté a déjà tracés."
+  },
+  "beta": {
+    "title": "Emporte-la sur le terrain.",
+    "body": "OxxRoad pour Android : navigation offroad, roadbook, rallye vérifié, cartes hors ligne, enregistrement et convoi, dans ta poche.",
+    "cta": "Rejoindre la bêta"
+  },
+  "footer": {
+    "tagline": "La navigation du monde offroad.",
+    "privacy": "Confidentialité",
+    "deleteAccount": "Supprimer le compte",
+    "cookies": "Cookies"
+  },
+  "cta": {
+    "download": "Télécharger l’app"
+  },
+  "soon": {
+    "title": "Bientôt disponible.",
+    "body": "OxxRoad arrive bientôt sur Google Play et l’App Store. On peaufine les derniers détails."
+  },
+  "map": {
+    "layerOutdoor": "Carte",
+    "layerSat": "Satellite",
+    "create": "Créer une trace",
+    "undo": "Annuler",
+    "clear": "Effacer",
+    "freeDraw": "Tracé libre",
+    "gpx": "Télécharger GPX",
+    "save": "Enregistrer sur mon compte",
+    "signout": "Se déconnecter",
+    "myTracks": "Mes traces",
+    "empty": "Pas encore de traces. Crée la première."
+  }
+}

@@ -1,73 +1,368 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>OXXRoad — Documentación legal</title>
-  <meta name="description" content="Política de privacidad y términos de uso de OXXRoad, la app de navegación GPS offroad para moto, MTB y eBike.">
-  <link rel="preconnect" href="https://rsms.me/">
-  <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
-  <style>
-    :root {
-      --bg: #07101c;
-      --bg-card: #0b1626;
-      --border: rgba(159, 176, 196, 0.18);
-      --text: rgba(238, 244, 250, 0.94);
-      --text-dim: rgba(186, 200, 214, 0.72);
-      --accent: #ff7a1a;
-    }
-    * { box-sizing: border-box; }
-    html { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
-    body {
-      margin: 0; min-height: 100vh; display: grid; place-items: center;
-      background:
-        radial-gradient(circle at 20% 0%, rgba(255, 122, 26, 0.1), transparent 45%),
-        radial-gradient(circle at 90% 100%, rgba(67, 200, 246, 0.06), transparent 40%),
-        var(--bg);
-      color: var(--text);
-      -webkit-font-smoothing: antialiased;
-    }
-    .wrap { max-width: 560px; padding: 40px 20px; text-align: center; }
-    .brand {
-      font-weight: 900; font-size: 34px; letter-spacing: 0.14em; text-transform: uppercase; margin: 0;
-    }
-    .brand b { color: var(--accent); }
-    .tagline {
-      color: var(--text-dim); font-size: 14px; letter-spacing: 0.08em;
-      text-transform: uppercase; font-weight: 600; margin: 8px 0 48px;
-    }
-    .cards { display: grid; gap: 14px; }
-    a.card {
-      display: block; padding: 22px 26px; text-align: left;
-      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.015)), var(--bg-card);
-      border: 1px solid var(--border); border-radius: 18px;
-      text-decoration: none; color: var(--text);
-      transition: border-color 0.15s ease, transform 0.15s ease;
-    }
-    a.card:hover { border-color: rgba(255, 122, 26, 0.5); transform: translateY(-2px); }
-    a.card h2 { margin: 0 0 4px; font-size: 18px; font-weight: 850; letter-spacing: -0.02em; }
-    a.card p { margin: 0; color: var(--text-dim); font-size: 14px; }
-    a.card .arrow { float: right; color: var(--accent); font-size: 20px; font-weight: 900; }
-    footer { margin-top: 56px; font-size: 12px; color: var(--text-dim); letter-spacing: 0.06em; text-transform: uppercase; }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OxxRoad: la app del mundo offroad. Moto, MTB y eBike</title>
+  <meta name="description" content="Navegación offroad completa: roadbook de rally, mapas offline, grabación, SOS y comunidad. Para moto, MTB y eBike." />
+  <meta name="theme-color" content="#07090d" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="OxxRoad: la app del mundo offroad" />
+  <meta property="og:description" content="Roadbook de rally, mapas offline, grabación, SOS y comunidad. Para moto, MTB y eBike." />
+  <meta property="og:image" content="assets/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Fuentes (fase 1: Google Fonts; pasar a self-host en el pase de rendimiento) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/site.css" />
 </head>
 <body>
-  <div class="wrap">
-    <h1 class="brand"><b>OXX</b>Road</h1>
-    <p class="tagline">Navegación GPS Offroad — Moto · MTB · eBike</p>
-    <div class="cards">
-      <a class="card" href="./privacidad.html">
-        <span class="arrow">→</span>
-        <h2>Política de Privacidad</h2>
-        <p>Qué datos tratamos, con qué fin y qué derechos tienes.</p>
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="OxxRoad, inicio">
+        <img class="brand-logo" src="assets/logo/oxx-mark.png" alt="" width="917" height="540" />
+        <span class="brand-name">OXX<b>Road</b></span>
       </a>
-      <a class="card" href="./terminos.html">
-        <span class="arrow">→</span>
-        <h2>Términos y Condiciones</h2>
-        <p>Condiciones de uso, suscripción Premium y descargo de responsabilidad.</p>
-      </a>
+
+      <nav class="nav-links" aria-label="Secciones">
+        <a href="mapa.html" data-i18n="nav.map">Mapa</a>
+        <a href="#modos" data-i18n="nav.modes">Modos</a>
+        <a href="#roadbook" data-i18n="nav.roadbook">Roadbook</a>
+        <a href="#funciones" data-i18n="nav.features">Funciones</a>
+        <a href="#convoy" data-i18n="nav.community">Comunidad</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang" id="lang">
+          <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+            <span id="langCurrent">ES</span>
+            <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="lang-menu" id="langMenu" role="menu">
+            <button role="menuitem" data-lang="es" aria-current="true">Español</button>
+            <button role="menuitem" data-lang="en">English</button>
+            <button role="menuitem" data-lang="fr">Français</button>
+            <button role="menuitem" data-lang="de">Deutsch</button>
+            <button role="menuitem" data-lang="it">Italiano</button>
+            <button role="menuitem" data-lang="pt">Português</button>
+          </div>
+        </div>
+        <button type="button" class="btn btn-primary btn-nav" data-soon data-i18n="nav.cta">Descargar</button>
+      </div>
     </div>
-    <footer>© OXXRoad — offroad command</footer>
+  </header>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <main id="top">
+    <!-- ===================== HERO (Estela 3D) ===================== -->
+    <section class="hero" id="hero">
+      <canvas id="world" aria-hidden="true"></canvas>
+      <span class="hint" data-i18n="hero.hint">Dirige con el ratón. Mantén pulsado para acelerar</span>
+
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            <span class="line"><span class="line-i" data-i18n="hero.title1">El asfalto se acaba.</span></span>
+            <span class="line"><span class="line-i t-accent" data-i18n="hero.title2">Tu mundo empieza.</span></span>
+          </h1>
+          <p class="hero-sub h-rise d2" data-i18n="hero.sub">Navega fuera del asfalto y convierte cualquier ruta en un rally con cronometraje verificado. Mapas offline, convoy en vivo y SOS. Para moto, MTB y eBike.</p>
+          <div class="hero-cta h-rise d3">
+            <button type="button" class="btn btn-primary btn-store" data-magnet data-soon>
+              <svg class="store-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v10m0 0 3.5-3.5M12 13 8.5 9.5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+              <span data-i18n="cta.download">Descargar la app</span>
+            </button>
+            <a class="btn btn-ghost" data-magnet href="#modos" data-i18n="hero.ctaSecondary">Descubre la app</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase h-rise d2">
+          <div class="hero-phones">
+            <figure class="hero-shot">
+              <span class="hero-phone"><img src="assets/shots/cockpit-roadbook.webp" alt="Roadbook de rally en OxxRoad" width="720" height="1453" /></span>
+              <figcaption><b data-i18n="hero.f1t">Roadbook de rally</b><span data-i18n="hero.f1d">Viñetas tulip y rumbos CAP, automáticos.</span></figcaption>
+            </figure>
+            <figure class="hero-shot">
+              <span class="hero-phone"><img src="assets/shots/nav-live.webp" alt="Track navegándose sobre el mapa en OxxRoad" width="720" height="1449" /></span>
+              <figcaption><b data-i18n="hero.f2t">Navegación en vivo</b><span data-i18n="hero.f2d">Sigue tu track sobre el mapa, en tiempo real.</span></figcaption>
+            </figure>
+          </div>
+          <figure class="hero-shot hero-shot-wide">
+            <span class="hero-phone hero-phone-wide"><img src="assets/shots/elevacion-live.webp" alt="Navegación con panel de elevación en OxxRoad" width="1280" height="554" /></span>
+            <figcaption><b data-i18n="hero.f3t">Perfil de elevación</b><span data-i18n="hero.f3d">El terreno que viene, antes de pisarlo.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MANIFIESTO ===================== -->
+    <section class="section manifesto">
+      <div class="wrap manifesto-inner">
+        <p data-reveal data-i18n="manifesto.small">Cualquier app te lleva por un track.</p>
+        <p class="big" data-reveal>
+          <span data-i18n="manifesto.big1">Ninguna verifica</span>
+          <span class="t-accent" data-i18n="manifesto.big2">tu tiempo.</span>
+        </p>
+        <p class="support" data-reveal data-i18n="manifesto.support">Planifica, navega, graba y comparte. Y cuando compites, OxxRoad contrasta tu recorrido con el trazado: salida, checkpoints y corredor. Aquí un tiempo significa algo.</p>
+      </div>
+    </section>
+
+    <!-- ===================== MODOS ===================== -->
+    <section class="section" id="modos">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title"><span data-i18n="modos.title1">Tres disciplinas.</span> <span class="t-accent" data-i18n="modos.title2">Un instrumento.</span></h2>
+          <p class="section-body" data-i18n="modos.body">
+            OxxRoad cambia de piel según lo que pilotes: rutas, perfiles
+            y tracks pensados para cada disciplina.
+          </p>
+        </div>
+
+        <div class="modos-row" data-reveal>
+          <article class="modo" data-mode="moto" tabindex="0">
+            <img class="bg" src="assets/photo/moto-dusk.jpg" alt="Moto trail levantando polvo al atardecer" loading="lazy" />
+            <div class="modo-content">
+              <p class="modo-tag" data-i18n="modos.moto.tag">Moto</p>
+              <h3 class="modo-name" data-i18n="modos.moto.name">Ruta moto</h3>
+              <p class="modo-desc" data-i18n="modos.moto.desc">
+                Pistas rápidas, enlaces largos y navegación de rally
+                con roadbook y rumbos CAP.
+              </p>
+            </div>
+          </article>
+          <article class="modo" data-mode="mtb" tabindex="0">
+            <img class="bg" src="assets/photo/mtb-drop.jpg" alt="Ciclista de MTB bajando un escalón de roca" loading="lazy" />
+            <div class="modo-content">
+              <p class="modo-tag" data-i18n="modos.mtb.tag">MTB</p>
+              <h3 class="modo-name" data-i18n="modos.mtb.name">Trail técnico</h3>
+              <p class="modo-desc" data-i18n="modos.mtb.desc">
+                Senderos, descensos y tracks de la comunidad
+                para buscar el trazado fino.
+              </p>
+            </div>
+          </article>
+          <article class="modo" data-mode="ebike" tabindex="0">
+            <img class="bg" src="assets/photo/ebike-dark.jpg" alt="eBike de montaña en un bosque oscuro" loading="lazy" />
+            <div class="modo-content">
+              <p class="modo-tag" data-i18n="modos.ebike.tag">eBike</p>
+              <h3 class="modo-name" data-i18n="modos.ebike.name">Trail asistido</h3>
+              <p class="modo-desc" data-i18n="modos.ebike.desc">
+                Bucles y rutas offroad a tu medida, pensados
+                para tu autonomía y tu nivel.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ROADBOOK ===================== -->
+    <section class="section roadbook" id="roadbook">
+      <div class="wrap rb-grid">
+        <div class="rb-copy">
+          <div data-reveal>
+            <h2 class="section-title"><span data-i18n="rb.title1">El roadbook,</span><br /><span class="t-accent" data-i18n="rb.title2">como en el Dakar.</span></h2>
+            <p class="section-body" data-i18n="rb.body">
+              Cualquier track se convierte en un roadbook de rally: viñetas tulip,
+              rumbos CAP y avisos de peligro, generados automáticamente.
+            </p>
+          </div>
+          <ul class="rb-points" data-reveal>
+            <li>
+              <span class="k" data-i18n="rb.p1k">Tripmaster</span>
+              <span class="v" data-i18n="rb.p1v">PARCIAL y ODO en vivo, con ajuste fino de odómetro como en carrera.</span>
+            </li>
+            <li>
+              <span class="k" data-i18n="rb.p2k">Cockpit</span>
+              <span class="v" data-i18n="rb.p2v">Pantalla limpia de carrera: el mapa se aparta y mandan las viñetas.</span>
+            </li>
+            <li>
+              <span class="k" data-i18n="rb.p3k">Ensayo</span>
+              <span class="v" data-i18n="rb.p3v">Recorre la etapa desde el sofá con el modo ensayo, antes de pisar la pista.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="rb-visual" data-reveal>
+          <div class="phone main">
+            <img src="assets/shots/cockpit-roadbook.webp" alt="Cockpit de roadbook de OxxRoad: tripmaster con PARCIAL, ODO y CAP, y viñetas tulip" width="720" height="1453" loading="lazy" />
+          </div>
+          <div class="phone side">
+            <img src="assets/shots/ficha-roadbook.webp" alt="Mapa nocturno de OxxRoad con un track naranja y la ficha del roadbook" width="720" height="1453" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FUNCIONES ===================== -->
+    <section class="section" id="funciones">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <h2 class="section-title" data-i18n="ft.title">Equipamiento de serie.</h2>
+        </div>
+
+        <div class="bento">
+          <article class="cell is-tall" data-reveal style="--shot-pos: center bottom">
+            <img class="shot" src="assets/shots/mapas-offline.webp" alt="Panel de mapas offline de OxxRoad" loading="lazy" />
+            <div class="cell-text">
+              <h3 class="cell-title" data-i18n="ft.offline.t">Mapas offline</h3>
+              <p class="cell-desc" data-i18n="ft.offline.d">Descarga la zona antes de salir y navega sin cobertura. Lo que ya has visto se guarda solo.</p>
+            </div>
+          </article>
+
+          <article class="cell" data-reveal style="--shot-pos: center top">
+            <img class="shot" src="assets/shots/grabacion.webp" alt="Grabación de track en OxxRoad con tiempo y distancia" loading="lazy" />
+            <div class="cell-text">
+              <h3 class="cell-title" data-i18n="ft.rec.t">Grabación</h3>
+              <p class="cell-desc" data-i18n="ft.rec.d">Graba la salida con la pantalla apagada y guárdala como track.</p>
+            </div>
+          </article>
+
+          <article class="cell" data-reveal style="--shot-pos: center bottom">
+            <img class="shot" src="assets/shots/sos.webp" alt="Pantalla de emergencia SOS de OxxRoad" loading="lazy" />
+            <div class="cell-text">
+              <h3 class="cell-title" data-i18n="ft.sos.t">SOS</h3>
+              <p class="cell-desc" data-i18n="ft.sos.d">Comparte tu posición o pide ayuda con dos toques.</p>
+            </div>
+          </article>
+
+          <article class="cell" data-reveal style="--shot-pos: center 88%">
+            <img class="shot" src="assets/shots/social.webp" alt="Ajustes de voz en navegación y modo una mano en OxxRoad" loading="lazy" />
+            <div class="cell-text">
+              <h3 class="cell-title" data-i18n="ft.voz.t">Voz en navegación</h3>
+              <p class="cell-desc" data-i18n="ft.voz.d">Avisos hablados de cada maniobra. Los ojos, en la pista.</p>
+            </div>
+          </article>
+
+          <article class="cell" data-reveal style="--shot-pos: center top">
+            <img class="shot" src="assets/shots/offroadpro.webp" alt="OffroadPRO de OxxRoad marcando puntos A y B en el mapa" loading="lazy" />
+            <div class="cell-text">
+              <h3 class="cell-title" data-i18n="ft.pro.t">OffroadPRO</h3>
+              <p class="cell-desc" data-i18n="ft.pro.d">Marca A y B: la IA traza alternativas offroad y compara el terreno.</p>
+            </div>
+          </article>
+
+          <article class="cell" data-reveal style="--shot-pos: center center">
+            <img class="shot" src="assets/shots/loopforge.webp" alt="LoopForge de OxxRoad: ruta circular con distancia objetivo" loading="lazy" />
+            <div class="cell-text">
+              <h3 class="cell-title" data-i18n="ft.loop.t">LoopForge</h3>
+              <p class="cell-desc" data-i18n="ft.loop.d">Elige distancia y punto de salida: OxxRoad fabrica el bucle.</p>
+            </div>
+          </article>
+
+          <article class="cell is-wide" data-reveal style="--shot-pos: center top">
+            <img class="shot" src="assets/shots/competicion.webp" alt="Competición Rally Bikes en OxxRoad" loading="lazy" />
+            <div class="cell-text">
+              <h3 class="cell-title" data-i18n="ft.rally.t">Rally verificado</h3>
+              <p class="cell-desc" data-i18n="ft.rally.d">Cualquier track se convierte en rally: salida real, checkpoints automáticos y una clasificación en la que se puede confiar.</p>
+            </div>
+          </article>
+
+          <article class="cell" data-reveal style="--shot-pos: center top">
+            <img class="shot" src="assets/shots/descensos.webp" alt="Generador de descensos MTB de OxxRoad" loading="lazy" />
+            <div class="cell-text">
+              <h3 class="cell-title" data-i18n="ft.desc.t">Descensos</h3>
+              <p class="cell-desc" data-i18n="ft.desc.d">De cota alta a cota baja, priorizando offroad puro.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="also" data-reveal>
+          <span class="also-label" data-i18n="ft.alsoLabel">Y además</span>
+          <span class="pill" data-i18n="ft.also1">Crear track con perfiles offroad</span>
+          <span class="pill" data-i18n="ft.also2">Importar y exportar GPX</span>
+          <span class="pill" data-i18n="ft.also3">Modo una mano</span>
+          <span class="pill" data-i18n="ft.also4">Capas OXX Dirt</span>
+          <span class="pill" data-i18n="ft.also5">6 idiomas</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONVOY / COMUNIDAD ===================== -->
+    <section class="section convoy" id="convoy">
+      <div class="wrap cv-grid">
+        <div class="cv-visual" data-reveal>
+          <div class="phone main">
+            <img src="assets/shots/mi-grupo.webp" alt="Convoy en vivo de OxxRoad: grupo de riders con código de invitación" width="720" height="1453" loading="lazy" />
+          </div>
+          <div class="phone side">
+            <img src="assets/shots/comunidad.webp" alt="Tracks de la comunidad en OxxRoad" width="720" height="1453" loading="lazy" />
+          </div>
+        </div>
+
+        <div data-reveal>
+          <h2 class="section-title"><span data-i18n="cv.title1">Nunca ruedas</span> <span class="t-accent" data-i18n="cv.title2">solo.</span></h2>
+          <p class="section-body" data-i18n="cv.body">
+            Convoy en vivo con tu grupo, código de invitación de un toque
+            y los tracks que la comunidad ya ha pisado.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== DESCARGA ===================== -->
+    <section class="beta" id="descarga">
+      <img class="bg" src="assets/photo/polvo-epic.jpg" alt="" loading="lazy" />
+      <div class="wrap">
+        <div class="beta-inner" data-reveal>
+          <h2 class="beta-title" data-i18n="beta.title">Llévatela al terreno.</h2>
+          <p class="beta-body" data-i18n="beta.body">OxxRoad para Android: navegación offroad, roadbook, rally verificado, mapas offline, grabación y convoy, en tu bolsillo.</p>
+          <div class="beta-cta">
+            <button type="button" class="btn btn-primary btn-store" data-magnet data-soon>
+              <svg class="store-ico" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v10m0 0 3.5-3.5M12 13 8.5 9.5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+              <span data-i18n="cta.download">Descargar la app</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="wrap">
+      <span>© <span id="year"></span> OxxRoad</span>
+      <span data-i18n="footer.tagline">Navegación para el mundo offroad.</span>
+      <nav class="footer-legal" aria-label="Legal">
+        <a href="/privacidad" data-i18n="footer.privacy">Privacidad</a>
+        <a href="/eliminar-cuenta" data-i18n="footer.deleteAccount">Eliminar cuenta</a>
+        <a href="/cookies" data-i18n="footer.cookies">Cookies</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- ===================== POPUP "PRÓXIMAMENTE" ===================== -->
+  <div class="soon-overlay" id="soonModal" hidden>
+    <div class="soon-card" role="dialog" aria-modal="true" aria-labelledby="soonTitle">
+      <button type="button" class="soon-close" id="soonClose" aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <h3 class="soon-title" id="soonTitle" data-i18n="soon.title">Muy pronto.</h3>
+      <p class="soon-body" data-i18n="soon.body">OxxRoad llega muy pronto a Google Play y App Store. Estamos dando los últimos retoques.</p>
+      <div class="soon-stores">
+        <span class="soon-store">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.87l13-8.5a1 1 0 0 0 0-1.74l-13-8.5A1 1 0 0 0 5 3.5Z" fill="currentColor"/></svg>
+          Google Play
+        </span>
+        <span class="soon-store">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M16.4 12.6c0-2 1.6-3 1.7-3-1-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.2 2-1.4 2.4-.4 6 1 8 .7 1 1.4 2 2.5 2 1 0 1.3-.6 2.5-.6s1.5.6 2.5.6 1.7-1 2.4-2c.5-.7.9-1.5.9-1.6-.1 0-1.8-.7-1.8-2.8Z" fill="currentColor"/><path d="M14.3 6.3c.5-.7.9-1.6.8-2.6-.8 0-1.8.6-2.4 1.3-.5.6-.9 1.5-.8 2.4.9.1 1.8-.4 2.4-1.1Z" fill="currentColor"/></svg>
+          App Store
+        </span>
+      </div>
+    </div>
   </div>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/world.js" defer></script>
 </body>
 </html>

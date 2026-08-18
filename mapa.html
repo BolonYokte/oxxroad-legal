@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mapa · OxxRoad: crea tu track offroad</title>
+  <meta name="description" content="Crea tracks offroad sobre el mapa: capas normal y satélite, traza por sendas, descarga GPX y guarda en tu cuenta." />
+  <meta name="theme-color" content="#07090d" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <!-- Fuentes (fase 1: Google Fonts; pasar a self-host en el pase de rendimiento) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/mapa.css" />
+
+  <!-- OpenLayers (CDN) — expone el global `ol` -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@9.2.4/ol.css" />
+  <script src="https://cdn.jsdelivr.net/npm/ol@9.2.4/dist/ol.js" defer></script>
+
+  <!-- Google Identity Services (login) -->
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body class="map-body">
+  <!-- ===================== NAV ===================== -->
+  <header class="nav is-solid" id="nav">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="OxxRoad, inicio">
+        <img class="brand-logo" src="assets/logo/oxx-mark.png" alt="" width="917" height="540" />
+        <span class="brand-name">OXX<b>Road</b></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Secciones">
+        <a href="mapa.html" aria-current="page" data-i18n="nav.map">Mapa</a>
+        <a href="index.html#modos" data-i18n="nav.modes">Modos</a>
+        <a href="index.html#roadbook" data-i18n="nav.roadbook">Roadbook</a>
+        <a href="index.html#funciones" data-i18n="nav.features">Funciones</a>
+        <a href="index.html#convoy" data-i18n="nav.community">Comunidad</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="map-login" id="navLogin">
+          <div id="gsiBtn"></div>
+          <button id="btnSignOut" class="map-btn map-btn-ghost" hidden data-i18n="map.signout">Salir</button>
+        </div>
+        <div class="lang" id="lang">
+          <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false">
+            <span id="langCurrent">ES</span>
+            <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="lang-menu" id="langMenu" role="menu">
+            <button role="menuitem" data-lang="es" aria-current="true">Español</button>
+            <button role="menuitem" data-lang="en">English</button>
+            <button role="menuitem" data-lang="fr">Français</button>
+            <button role="menuitem" data-lang="de">Deutsch</button>
+            <button role="menuitem" data-lang="it">Italiano</button>
+            <button role="menuitem" data-lang="pt">Português</button>
+          </div>
+        </div>
+        <a class="btn btn-primary btn-nav" href="index.html#descarga" data-i18n="nav.cta">Descargar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="map-page">
+    <div class="map-stage">
+      <div id="map" role="application" aria-label="Mapa interactivo"></div>
+      <div class="map-topbar">
+        <div class="map-layer-switch" role="group" aria-label="Capa del mapa">
+          <button id="layerOutdoor" aria-pressed="true" data-i18n="map.layerOutdoor">Mapa</button>
+          <button id="layerSat" aria-pressed="false" data-i18n="map.layerSat">Satélite</button>
+        </div>
+        <button id="btnLocate" class="map-btn map-btn-ghost map-icon-btn" aria-label="Mi ubicación" title="Mi ubicación">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="7"/>
+            <line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/>
+            <line x1="1" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="23" y2="12"/>
+            <circle cx="12" cy="12" r="2.4" fill="currentColor" stroke="none"/>
+          </svg>
+        </button>
+        <div class="map-spacer"></div>
+        <div class="map-actions">
+          <button id="btnCreate" class="map-btn" data-i18n="map.create">Crear track</button>
+          <label class="map-freedraw" hidden><input type="checkbox" id="freeDraw"> <span data-i18n="map.freeDraw">Trazo libre</span></label>
+          <button id="btnUndo" class="map-btn map-btn-ghost" hidden data-i18n="map.undo">Deshacer</button>
+          <button id="btnClear" class="map-btn map-btn-ghost" hidden data-i18n="map.clear">Limpiar</button>
+          <button id="btnGpx" class="map-btn map-btn-ghost" hidden data-i18n="map.gpx">Descargar GPX</button>
+          <button id="btnSave" class="map-btn" hidden data-i18n="map.save">Guardar en mi cuenta</button>
+        </div>
+      </div>
+      <div class="map-readout" id="readout" hidden>
+        <span><b id="distKm">0,0</b> km</span><span><b id="ascM">0</b> m D+</span>
+      </div>
+      <aside class="map-mytracks" id="myTracks" hidden>
+        <header><b data-i18n="map.myTracks">Mis tracks</b><span id="mtStats" class="map-mt-stats"></span></header>
+        <ul id="mtList" class="map-mt-list"></ul>
+        <p id="mtEmpty" class="map-mt-empty" hidden data-i18n="map.empty">Aún no has guardado tracks. Crea el primero.</p>
+      </aside>
+    </div>
+  </main>
+
+  <script src="js/i18n.js" defer></script>
+  <script type="module" src="js/mapa.js"></script>
+</body>
+</html>

@@ -1,173 +1,163 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Política de Privacidad — OXXRoad</title>
-  <meta name="description" content="Política de privacidad de OXXRoad, la app de navegación GPS offroad para moto, MTB y eBike.">
-  <link rel="preconnect" href="https://rsms.me/">
-  <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
-  <style>
-    :root {
-      --bg: #07101c;
-      --bg-card: #0b1626;
-      --border: rgba(159, 176, 196, 0.18);
-      --text: rgba(238, 244, 250, 0.94);
-      --text-dim: rgba(186, 200, 214, 0.72);
-      --accent: #ff7a1a;
-      --accent-soft: rgba(255, 122, 26, 0.14);
-      --pending-bg: rgba(255, 122, 26, 0.18);
-      --pending-border: rgba(255, 122, 26, 0.5);
-    }
-    * { box-sizing: border-box; }
-    html { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
-    body {
-      margin: 0;
-      background:
-        radial-gradient(circle at 20% 0%, rgba(255, 122, 26, 0.08), transparent 40%),
-        radial-gradient(circle at 90% 10%, rgba(67, 200, 246, 0.05), transparent 35%),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      font-size: 16px;
-      -webkit-font-smoothing: antialiased;
-    }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
-    header { margin-bottom: 40px; }
-    .brand {
-      display: inline-flex; align-items: baseline; gap: 0;
-      font-weight: 900; font-size: 22px; letter-spacing: 0.14em; text-transform: uppercase;
-      text-decoration: none;
-    }
-    .brand b { color: var(--accent); font-weight: 900; }
-    .brand span { color: var(--text); font-weight: 900; }
-    .kicker {
-      color: var(--accent); font-size: 11px; font-weight: 800;
-      letter-spacing: 0.16em; text-transform: uppercase; margin: 28px 0 6px;
-    }
-    h1 { font-size: 30px; font-weight: 900; letter-spacing: -0.03em; line-height: 1.15; margin: 0 0 10px; }
-    .meta {
-      display: grid; gap: 4px; margin: 20px 0 0; padding: 16px 18px;
-      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
-      font-size: 14px; color: var(--text-dim);
-    }
-    .meta b { color: var(--text); font-weight: 700; }
-    h2 {
-      font-size: 19px; font-weight: 850; letter-spacing: -0.02em;
-      margin: 40px 0 12px; padding-top: 24px; border-top: 1px solid var(--border);
-    }
-    h2 .num { color: var(--accent); margin-right: 8px; }
-    p, li { color: var(--text-dim); }
-    strong { color: var(--text); font-weight: 700; }
-    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
-    th, td { text-align: left; padding: 10px 12px; border: 1px solid var(--border); vertical-align: top; }
-    th { background: var(--bg-card); color: var(--text); font-weight: 800; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; }
-    td { color: var(--text-dim); }
-    td strong { color: var(--text); }
-    ul { padding-left: 22px; }
-    li { margin: 6px 0; }
-    .pending {
-      background: var(--pending-bg); border: 1px dashed var(--pending-border);
-      border-radius: 6px; padding: 1px 8px; color: var(--accent); font-weight: 700; font-style: normal;
-    }
-    .callout {
-      margin: 16px 0; padding: 14px 18px; border-radius: 14px;
-      background: var(--accent-soft); border: 1px solid rgba(255, 122, 26, 0.3);
-      color: var(--text); font-size: 14.5px;
-    }
-    footer {
-      margin-top: 60px; padding-top: 24px; border-top: 1px solid var(--border);
-      font-size: 12px; color: var(--text-dim); letter-spacing: 0.04em;
-      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;
-    }
-    footer a { color: var(--accent); text-decoration: none; }
-    @media (max-width: 600px) {
-      body { font-size: 15px; }
-      h1 { font-size: 25px; }
-      table { display: block; overflow-x: auto; }
-    }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Política de privacidad | OXXRoad</title>
+  <meta name="description" content="Política de privacidad de OXXRoad para la app y los servicios web de navegación offroad." />
+  <meta name="theme-color" content="#07090d" />
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/legal.css" />
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <a class="brand" href="./index.html"><b>OXX</b><span>ROAD</span></a>
-      <div class="kicker">Documentación legal</div>
-      <h1>Política de Privacidad</h1>
-      <div class="meta">
-        <div><b>Última actualización:</b> <mark class="pending">[PENDIENTE: FECHA]</mark></div>
-        <div><b>Responsable del tratamiento:</b> <mark class="pending">[PENDIENTE: INICIALES, PAÍS]</mark></div>
-        <div><b>Contacto:</b> <mark class="pending">[PENDIENTE: CORREO DE CONTACTO]</mark></div>
+  <div class="legal-glow legal-glow-a" aria-hidden="true"></div>
+  <div class="legal-glow legal-glow-b" aria-hidden="true"></div>
+  <header class="legal-nav">
+    <a class="legal-brand" href="/" aria-label="OXXRoad, inicio">
+      <img src="/assets/logo/oxx-mark.png" alt="" />
+      <span>OXX<b>Road</b></span>
+    </a>
+    <a class="legal-back" href="/">Volver a OXXRoad</a>
+  </header>
+
+  <main class="legal-shell">
+    <section class="legal-hero">
+      <p class="legal-kicker">Transparencia y control</p>
+      <h1>Política de privacidad</h1>
+      <p class="legal-lead">Esta política explica qué datos usa OXXRoad, por qué los necesita, con quién pueden compartirse y cómo puedes eliminarlos.</p>
+      <div class="legal-meta">
+        <span><strong>Responsable</strong> David Quiza Gonzalez</span>
+        <span><strong>País</strong> España</span>
+        <span><strong>Actualizada</strong> 18 de agosto de 2026</span>
+        <span><strong>Contacto</strong> <a href="mailto:privacidad@oxxroad.com">privacidad@oxxroad.com</a></span>
       </div>
-    </header>
+    </section>
 
-    <p>OXXRoad («la app», «nosotros») es una aplicación de navegación GPS offroad para moto, MTB y eBike. Esta política explica qué datos tratamos, con qué fin y qué derechos tienes.</p>
+    <nav class="legal-index" aria-label="Contenido">
+      <a href="#alcance">Alcance</a>
+      <a href="#datos">Datos</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#terceros">Proveedores</a>
+      <a href="#conservacion">Conservación</a>
+      <a href="#derechos">Tus derechos</a>
+    </nav>
 
-    <h2><span class="num">1.</span>Datos que tratamos</h2>
-    <table>
-      <tr><th>Categoría</th><th>Datos</th><th>Origen</th></tr>
-      <tr><td><strong>Ubicación precisa</strong></td><td>Coordenadas GPS, rumbo, velocidad, precisión, altitud. Incluye <strong>ubicación en segundo plano</strong> durante navegación, grabación de tracks o intentos de rally.</td><td>Sensor del dispositivo (con tu permiso)</td></tr>
-      <tr><td><strong>Cuenta</strong></td><td>ID de Google, correo, nombre y foto de perfil.</td><td>Inicio de sesión con Google (opcional)</td></tr>
-      <tr><td><strong>Contenido del usuario</strong></td><td>Tracks creados/grabados/importados, roadbooks, POIs, perfil de vehículo.</td><td>Generado por ti</td></tr>
-      <tr><td><strong>Posición compartida en grupo</strong></td><td>Tu posición en tiempo (cuasi) real <strong>solo si activas</strong> la compartición en un grupo.</td><td>Tú (opt-in)</td></tr>
-      <tr><td><strong>Competición / Rally</strong></td><td>Trazas GPS de tus intentos, tiempos y resultados de validación.</td><td>Generado al competir</td></tr>
-      <tr><td><strong>Diagnóstico técnico</strong></td><td>Errores y datos básicos de uso para estabilidad.</td><td>Automático</td></tr>
-    </table>
-    <div class="callout">No tratamos categorías especiales de datos ni hacemos perfilado publicitario. <strong>No vendemos tus datos.</strong></div>
+    <article class="legal-content">
+      <section id="alcance">
+        <span class="section-num">01</span>
+        <h2>Alcance y responsable</h2>
+        <p>OXXRoad es una aplicación de navegación GPS offroad para moto, MTB y eBike. Esta política se aplica a la app Android, a oxxroad.com, al mapa web y a servicios asociados como Comunidad, Mi Grupo, Convoy Guardian y Rally Bikes.</p>
+        <p>El responsable del tratamiento es <strong>David Quiza Gonzalez, España</strong>. Para cualquier consulta de privacidad puedes escribir a <a href="mailto:privacidad@oxxroad.com">privacidad@oxxroad.com</a>.</p>
+      </section>
 
-    <h2><span class="num">2.</span>Finalidades y base legal (RGPD)</h2>
-    <ul>
-      <li><strong>Prestar la navegación, grabación y exploración</strong> (ejecución del servicio que solicitas).</li>
-      <li><strong>Cuenta, grupos y competición</strong> (ejecución del servicio / tu consentimiento).</li>
-      <li><strong>Compartir tu posición con tu grupo</strong> (tu consentimiento explícito, revocable en cualquier momento).</li>
-      <li><strong>Estabilidad y mejora</strong> (interés legítimo).</li>
-      <li><strong>Cobro de la suscripción Premium</strong> (ejecución de contrato; gestionado por la tienda de apps).</li>
-    </ul>
+      <section id="datos">
+        <span class="section-num">02</span>
+        <h2>Datos que tratamos</h2>
+        <div class="legal-grid">
+          <div class="data-card"><strong>Cuenta y perfil</strong><p>Identificador de Google, correo electrónico, nombre visible, foto de perfil cuando Google la facilita, alias y datos de perfil o vehículo que decidas guardar.</p></div>
+          <div class="data-card"><strong>Ubicación y actividad</strong><p>Coordenadas precisas, hora, precisión, rumbo, velocidad y altitud durante las funciones que activas. De estos datos pueden derivarse distancia, desnivel, tiempos y progreso.</p></div>
+          <div class="data-card"><strong>Contenido</strong><p>Tracks creados, grabados o importados, roadbooks, puntos de interés, rutas compartidas con la comunidad y configuraciones asociadas.</p></div>
+          <div class="data-card"><strong>Grupo y Guardian</strong><p>Pertenencia al grupo, última posición conocida, estado de conexión, eventos de seguridad y respuestas a comprobaciones. Los enlaces familiares muestran solo los datos necesarios para seguir el convoy.</p></div>
+          <div class="data-card"><strong>Competición</strong><p>Inscripciones, intentos, trazas GPS, checkpoints, tiempos, incidencias de validación y clasificaciones de Rally Bikes.</p></div>
+          <div class="data-card"><strong>Comunidad y moderación</strong><p>Publicaciones, aceptación de normas, bloqueos, denuncias y decisiones de moderación. Las referencias de autor visibles en moderación están seudonimizadas.</p></div>
+          <div class="data-card"><strong>Datos técnicos</strong><p>Dirección IP y metadatos de red que reciben necesariamente nuestros proveedores al prestar el servicio, además de registros mínimos de seguridad del backend.</p></div>
+          <div class="data-card"><strong>Datos locales</strong><p>Preferencias, tracks, roadbooks y mapas descargados pueden permanecer solo en tu dispositivo y no se envían salvo que uses una función que lo requiera.</p></div>
+        </div>
+        <div class="legal-callout"><strong>No vendemos datos personales.</strong> No usamos publicidad comportamental ni SDK de anuncios, y no utilizamos tu ubicación para publicidad.</div>
+      </section>
 
-    <h2><span class="num">3.</span>Ubicación en segundo plano</h2>
-    <p>La app usa la ubicación en segundo plano <strong>únicamente</strong> para mantener la navegación, la grabación de tracks y la validación de intentos de rally cuando la pantalla está apagada o la app no está en primer plano. Es una función <strong>iniciada por ti</strong> y activa <strong>solo durante esas sesiones</strong>. No se usa para publicidad ni para seguimiento continuo.</p>
+      <section id="finalidades">
+        <span class="section-num">03</span>
+        <h2>Para qué usamos los datos</h2>
+        <ul>
+          <li><strong>Prestar las funciones solicitadas:</strong> navegación, grabación, creación de rutas, mapas, meteorología, grupos, comunidad y competición.</li>
+          <li><strong>Sincronizar y proteger tu cuenta:</strong> autenticarte, guardar tu perfil y prevenir accesos o usos abusivos.</li>
+          <li><strong>Compartir cuando tú lo decides:</strong> publicar un track, compartir la ubicación con un grupo o crear un enlace Guardian.</li>
+          <li><strong>Seguridad y juego limpio:</strong> validar intentos de rally, gestionar incidencias, denuncias y bloqueos.</li>
+          <li><strong>Cumplir obligaciones legales</strong> y atender solicitudes de derechos o requerimientos válidos.</li>
+        </ul>
+        <p>La base jurídica principal es la ejecución del servicio que solicitas. Para permisos del dispositivo y comparticiones opcionales usamos tu consentimiento, que puedes retirar. Para seguridad, prevención del abuso y moderación usamos nuestro interés legítimo, ponderado frente a tus derechos. Cuando sea necesario, tratamos datos para cumplir obligaciones legales.</p>
+      </section>
 
-    <h2><span class="num">4.</span>Dónde se almacenan tus datos</h2>
-    <ul>
-      <li><strong>En tu dispositivo:</strong> tracks, roadbooks, POIs y preferencias (almacenamiento local del dispositivo).</li>
-      <li><strong>En nuestro backend</strong> (Cloudflare Workers + base de datos D1): datos de cuenta, grupos, posiciones compartidas y datos de competición.</li>
-    </ul>
-    <p><strong>Terceros que intervienen:</strong></p>
-    <ul>
-      <li><strong>Google</strong> (inicio de sesión / verificación de identidad).</li>
-      <li><strong>MapTiler / OpenTopoMap / OpenStreetMap</strong> (teselas de mapa).</li>
-      <li><strong>BRouter</strong> (cálculo de rutas offroad).</li>
-      <li><strong>Cloudflare</strong> (backend y base de datos).</li>
-      <li><strong>Google Play Billing</strong> (gestión de la suscripción) — <em>al activar Premium</em>.</li>
-      <li><mark class="pending">[PENDIENTE: proveedor de diagnóstico de errores]</mark> — <em>si se habilita</em>.</li>
-    </ul>
+      <section id="ubicacion">
+        <span class="section-num">04</span>
+        <h2>Ubicación precisa y en segundo plano</h2>
+        <p>OXXRoad necesita ubicación precisa para situarte en el mapa, grabar o navegar un track, calcular datos de actividad, mantener un convoy y validar checkpoints de Rally Bikes. La ubicación en segundo plano se utiliza <strong>solo mientras mantienes iniciada una sesión que la necesita</strong>, incluso si apagas la pantalla o cambias de app.</p>
+        <p>La app muestra una notificación de servicio activo cuando corresponde. Puedes detener la navegación, grabación, convoy o intento, y también retirar el permiso desde Android. Si lo retiras, esas funciones dejarán de funcionar, pero podrás seguir usando las partes que no necesiten GPS.</p>
+        <p>Las decisiones de checkpoint, antitrampas y resultados usan el GPS real. Cualquier ajuste visual de posición sobre el track se limita a la representación en pantalla.</p>
+      </section>
 
-    <h2><span class="num">5.</span>Compartición</h2>
-    <p>Tu posición solo es visible para los miembros de <strong>tu grupo</strong> y <strong>solo cuando activas</strong> la compartición. Puedes desactivarla o salir del grupo en cualquier momento. Los rankings de competición muestran tu nombre de usuario y tiempos.</p>
+      <section id="comparticion">
+        <span class="section-num">05</span>
+        <h2>Qué ve otra gente</h2>
+        <ul>
+          <li><strong>Mi Grupo:</strong> los miembros autorizados pueden ver la posición compartida y su antigüedad mientras participas en el grupo.</li>
+          <li><strong>Convoy Guardian:</strong> quien tenga el enlace puede ver el estado del convoy, nombres o etiquetas de miembros y la última posición disponible. El enlace dura entre 1 y 24 horas, por defecto 3, y puede revocarse antes.</li>
+          <li><strong>Comunidad:</strong> un track solo se publica cuando eliges compartirlo. Otros usuarios pueden ver su trazado y ficha. Puedes dejar de compartirlo.</li>
+          <li><strong>Rally Bikes:</strong> nombre visible, tiempos, posición en la clasificación y estado de validez pueden mostrarse a participantes o usuarios que consulten el rally.</li>
+        </ul>
+        <p>No publiques ni compartas un track si su trazado puede revelar un domicilio, lugar privado u otra información que no quieras hacer visible.</p>
+      </section>
 
-    <h2><span class="num">6.</span>Conservación y borrado</h2>
-    <ul>
-      <li>Los datos locales se borran al desinstalar la app o al limpiarlos desde sus ajustes.</li>
-      <li>Las posiciones de grupo se conservan <mark class="pending">[PENDIENTE: periodo de conservación]</mark>.</li>
-      <li>Puedes solicitar el borrado de tu cuenta y datos asociados escribiendo a <mark class="pending">[PENDIENTE: CORREO]</mark>; lo atenderemos en un plazo máximo de 30 días.</li>
-    </ul>
+      <section id="terceros">
+        <span class="section-num">06</span>
+        <h2>Proveedores y comunicaciones</h2>
+        <p>Usamos proveedores solo para prestar funciones concretas:</p>
+        <ul>
+          <li><strong>Google:</strong> inicio de sesión y verificación de identidad.</li>
+          <li><strong>Cloudflare:</strong> Workers, almacenamiento, bases de datos, seguridad y entrega de los servicios de OXXRoad.</li>
+          <li><strong>MapTiler, OpenFreeMap, OpenStreetMap y OpenTopoMap:</strong> cartografía, estilos y teselas de mapa según la capa elegida.</li>
+          <li><strong>BRouter y openrouteservice:</strong> cálculo de rutas. Se envían los puntos necesarios para solicitar el recorrido.</li>
+          <li><strong>Overpass y proveedores meteorológicos:</strong> datos geográficos, de terreno o de predicción solicitados para la zona consultada.</li>
+        </ul>
+        <p>Estas peticiones pueden incluir la dirección IP y el área geográfica consultada. Algunos proveedores pueden tratar datos fuera del Espacio Económico Europeo conforme a sus condiciones y mecanismos legales de transferencia. No damos acceso a terceros para que usen tus datos con fines publicitarios propios.</p>
+        <p>Las acciones SOS por WhatsApp, SMS, teléfono o mapas externos se ejecutan solo cuando las inicias; a partir de ese momento se aplican las condiciones de la aplicación elegida.</p>
+      </section>
 
-    <h2><span class="num">7.</span>Tus derechos (RGPD / usuarios UE)</h2>
-    <p>Acceso, rectificación, supresión, limitación, oposición y portabilidad. Para ejercerlos: <mark class="pending">[PENDIENTE: CORREO]</mark>. También puedes reclamar ante tu autoridad de protección de datos.</p>
+      <section id="seguridad">
+        <span class="section-num">07</span>
+        <h2>Seguridad</h2>
+        <p>Las comunicaciones con nuestros servicios usan HTTPS. Aplicamos autenticación, autorización por recurso, limitación de peticiones, enlaces Guardian revocables, separación de secretos y minimización de identificadores. Ningún sistema es infalible, pero revisamos estas medidas y limitamos los datos a lo necesario para cada función.</p>
+      </section>
 
-    <h2><span class="num">8.</span>Menores</h2>
-    <p>La app no está dirigida a menores de 16 años y no recopila datos de menores a sabiendas.</p>
+      <section id="conservacion">
+        <span class="section-num">08</span>
+        <h2>Conservación y borrado</h2>
+        <div class="retention-list">
+          <div><strong>Datos locales</strong><span>Hasta que los borres o desinstales la app. La copia de seguridad de Android está desactivada.</span></div>
+          <div><strong>Perfil y relaciones</strong><span>Mientras mantengas la cuenta o sean necesarios para el servicio. Se eliminan al borrar la cuenta.</span></div>
+          <div><strong>Posiciones, convoy y Guardian</strong><span>Como máximo 90 días en nuestros sistemas operativos; algunos datos efímeros caducan antes.</span></div>
+          <div><strong>Trazas GPS de Rally Bikes</strong><span>90 días. Los tiempos, splits y estado del intento pueden conservarse hasta que borres la cuenta.</span></div>
+          <div><strong>Tracks de Comunidad</strong><span>Hasta que dejes de compartirlos o borres la cuenta.</span></div>
+          <div><strong>Moderación</strong><span>El detalle libre se elimina 30 días después de resolver el caso. Los registros resueltos se conservan hasta 1 año; los pendientes, hasta su resolución.</span></div>
+        </div>
+        <p>Al borrar la cuenta eliminamos perfil, relaciones, posiciones, datos de grupo, publicaciones y datos personales de competición. Un rally público o compartido que hayas creado puede conservarse de forma anónima para no destruir resultados de otras personas. Los informes de moderación necesarios para seguridad pueden conservarse seudonimizados durante el plazo indicado.</p>
+        <p>Consulta el procedimiento completo en <a href="/eliminar-cuenta">Eliminar una cuenta de OXXRoad</a>.</p>
+      </section>
 
-    <h2><span class="num">9.</span>Cambios</h2>
-    <p>Publicaremos cualquier cambio en esta misma página y actualizaremos la fecha. Si el cambio es relevante, te avisaremos en la app.</p>
+      <section id="derechos">
+        <span class="section-num">09</span>
+        <h2>Tus derechos</h2>
+        <p>Puedes solicitar acceso, rectificación, supresión, limitación, oposición y portabilidad, así como retirar un consentimiento sin afectar al tratamiento anterior. Escribe a <a href="mailto:privacidad@oxxroad.com">privacidad@oxxroad.com</a>. Podremos pedirte una verificación razonable para proteger la cuenta.</p>
+        <p>También puedes presentar una reclamación ante la <a href="https://www.aepd.es/" target="_blank" rel="noreferrer">Agencia Española de Protección de Datos</a> o la autoridad competente de tu país.</p>
+      </section>
 
-    <h2><span class="num">10.</span>Contacto</h2>
-    <p><mark class="pending">[PENDIENTE: INICIALES]</mark> — <mark class="pending">[PENDIENTE: CORREO DE CONTACTO]</mark></p>
+      <section id="menores">
+        <span class="section-num">10</span>
+        <h2>Menores y cambios</h2>
+        <p>OXXRoad no está dirigida a menores de 16 años. Si detectamos que hemos recibido datos de un menor sin autorización válida, los eliminaremos.</p>
+        <p>Podemos actualizar esta política para reflejar cambios del producto, proveedores o normativa. Publicaremos la fecha de la nueva versión y, si el cambio es relevante, lo comunicaremos por un medio apropiado.</p>
+      </section>
+    </article>
+  </main>
 
-    <footer>
-      <span>© OXXRoad</span>
-      <span><a href="./index.html">Inicio</a> · <a href="./terminos.html">Términos y Condiciones</a></span>
-    </footer>
-  </div>
+  <footer class="legal-footer">
+    <span>OXXRoad · Offroad command</span>
+    <nav><a href="/">Inicio</a><a href="/eliminar-cuenta">Eliminar cuenta</a><a href="/cookies">Cookies</a></nav>
+  </footer>
 </body>
 </html>
